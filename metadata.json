@@ -1,0 +1,7 @@
+{
+  "name": "OOTAK Restaurant - Authentic Desi Flavors",
+  "description": "Premium Pakistani dining experience in Islamabad. Authentic BBQ, Karahi, and Biryani with a modern twist.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
